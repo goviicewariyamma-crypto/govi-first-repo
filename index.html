@@ -23,7 +23,9 @@
   .chip:nth-child(3) { background:#fff; color:#002A32; }
   .chip:nth-child(4) { background:#1E1F4A; color:#FAFF00; border:1px solid #FAFF00; }
   .gallery { columns:2; column-gap:14px; }
-  .pin { break-inside:avoid; border-radius:18px; padding:22px 16px; margin-bottom:14px; text-align:center; }
+  .pin { break-inside:avoid; border-radius:18px; margin-bottom:14px; overflow:hidden; background:#002A32; }
+  .pin img { width:100%; display:block; }
+  .pin figcaption { padding:10px 12px; text-align:center; font-family:'Oswald', Arial, sans-serif; font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#FAFF00; }
   .pin .ptitle { font-family:'Pirata One', Arial, sans-serif; font-size:30px; line-height:1.1; margin-bottom:8px; }
   .pin .psub { font-family:'Oswald', Arial, sans-serif; font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
   .pin1 { background:#FAFF00; color:#1E1F4A; height:280px; display:flex; flex-direction:column; justify-content:center; box-shadow:6px 6px 0 #ED254E; }
@@ -74,12 +76,12 @@
     <div class="card">
       <h2>Poster Gallery</h2>
       <div class="gallery">
-        <div class="pin pin1"><div class="ptitle">Electric Yellow</div><div class="psub">Deep Indigo Style</div></div>
-        <div class="pin pin2"><div class="ptitle">Red Crayola</div><div class="psub">Bold Poster</div></div>
-        <div class="pin pin3"><div class="ptitle">Gunmetal</div><div class="psub">Dark Design</div></div>
-        <div class="pin pin4"><div class="ptitle">Yellow Red Black</div><div class="psub">Bright Combination</div></div>
-        <div class="pin pin5"><div class="ptitle">Sunday Poster</div><div class="psub">9:16 Design Format</div></div>
-        <div class="pin pin6"><div class="ptitle">Geetha</div><div class="psub">Title Poster</div></div>
+        <figure class="pin"><img src="posters/kareena.jpg" alt="Lovely poster"><figcaption>Lovely</figcaption></figure>
+        <figure class="pin"><img src="posters/geetha.jpg" alt="Cute poster"><figcaption>Cute</figcaption></figure>
+        <figure class="pin"><img src="posters/green-energy.jpg" alt="Green energy poster"><figcaption>Green Energy</figcaption></figure>
+        <figure class="pin"><img src="posters/romantic-poster.jpg" alt="Romantic couple poster"><figcaption>Lovely Couple</figcaption></figure>
+        <figure class="pin"><img src="posters/yellow-red-black.jpg" alt="Yellow red black design"><figcaption>Yellow Red Black</figcaption></figure>
+        <figure class="pin"><img src="posters/sunday-design.jpg" alt="Sunday poster design format"><figcaption>Sunday Design</figcaption></figure>
       </div>
     </div>
 
