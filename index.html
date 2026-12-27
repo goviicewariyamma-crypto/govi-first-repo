@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Govi First Website</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+  body { min-height:100vh; background:#ffd400; color:#111; display:flex; align-items:center; justify-content:center; padding:24px; }
+  .card { max-width:520px; width:100%; background:#fff; border:6px solid #111; border-radius:24px; padding:40px 28px; text-align:center; box-shadow:12px 12px 0 #e60000; }
+  h1 { font-size:40px; margin-bottom:12px; }
+  h1 span { color:#e60000; }
+  p { font-size:18px; line-height:1.6; margin-bottom:24px; }
+  button { background:#111; color:#ffd400; border:none; padding:14px 28px; font-size:17px; font-weight:bold; border-radius:999px; cursor:pointer; }
+  button:active { transform:scale(0.97); }
+  #msg { margin-top:18px; font-weight:bold; color:#e60000; min-height:24px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Vanakkam <span>Chellam!</span></h1>
+    <p>Idhu Govi-oda first website.<br>GitHub repo-la irundhu, Ice create pannadhu.</p>
+    <button onclick="document.getElementById('msg').textContent='Super chellam, website work aagudhu!'">Click Pannu</button>
+    <div id="msg"></div>
+  </div>
+</body>
+</html>
