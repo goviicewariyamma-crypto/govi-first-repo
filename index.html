@@ -6,39 +6,26 @@
 <title>Kulfi | Personal Page</title>
 <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { min-height:100vh; background:#1E1F4A; color:#fff; font-family: Arial, sans-serif; padding:24px 16px 40px; }
-  .wrap { max-width:640px; margin:0 auto; }
-  .hero { background:#1E1F4A; color:#FAFF00; border:3px solid #FAFF00; border-radius:28px; padding:44px 28px; text-align:center; box-shadow:10px 10px 0 #ED254E; margin-bottom:28px; }
-  .avatar { width:96px; height:96px; margin:0 auto 16px; background:#FAFF00; color:#1E1F4A; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:44px; font-family:'Pirata One', Arial, sans-serif; }
-  h1 { font-family:'Pirata One', Arial, sans-serif; color:#FAFF00; font-size:56px; line-height:1.05; letter-spacing:1px; transform:scaleY(1.1); margin-bottom:14px; }
-  .tag { font-family:'Oswald', Arial, sans-serif; font-size:19px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
-  .card { background:#002A32; border:2px solid #ED254E; border-radius:20px; padding:24px; margin-bottom:18px; }
-  .card h2 { font-family:'Pirata One', Arial, sans-serif; color:#FAFF00; font-size:34px; letter-spacing:1px; transform:scaleY(1.1); transform-origin:left center; margin-bottom:14px; }
-  .card p, .card li { font-size:16px; line-height:1.7; color:#fff; }
-  .card ul { padding-left:20px; }
-  .chips { display:flex; flex-wrap:wrap; gap:10px; }
-  .chip { background:#ED254E; color:#fff; padding:8px 16px; border-radius:999px; font-weight:bold; font-size:14px; }
-  .chip:nth-child(2) { background:#FAFF00; color:#1E1F4A; }
-  .chip:nth-child(3) { background:#fff; color:#002A32; }
-  .chip:nth-child(4) { background:#1E1F4A; color:#FAFF00; border:1px solid #FAFF00; }
-  .gallery { columns:2; column-gap:14px; }
-  .pin { break-inside:avoid; border-radius:18px; margin-bottom:14px; overflow:hidden; background:#002A32; }
-  .pin img { width:100%; display:block; }
-  .pin figcaption { padding:10px 12px; text-align:center; font-family:'Oswald', Arial, sans-serif; font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#FAFF00; }
-  .pin .ptitle { font-family:'Pirata One', Arial, sans-serif; font-size:30px; line-height:1.1; margin-bottom:8px; }
-  .pin .psub { font-family:'Oswald', Arial, sans-serif; font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
-  .pin1 { background:#FAFF00; color:#1E1F4A; height:280px; display:flex; flex-direction:column; justify-content:center; box-shadow:6px 6px 0 #ED254E; }
-  .pin2 { background:#ED254E; color:#fff; height:200px; display:flex; flex-direction:column; justify-content:center; }
-  .pin2 .ptitle { color:#FAFF00; }
-  .pin3 { background:#002A32; color:#FAFF00; border:2px solid #FAFF00; height:230px; display:flex; flex-direction:column; justify-content:center; }
-  .pin4 { background:linear-gradient(160deg,#ffd400 55%,#e60000 55%,#e60000 75%,#111 75%); color:#111; height:300px; display:flex; flex-direction:column; justify-content:center; }
-  .pin4 .ptitle { color:#111; background:#FAFF00; border-radius:10px; padding:4px 8px; }
-  .pin5 { background:#1E1F4A; color:#FAFF00; border:2px solid #ED254E; height:190px; display:flex; flex-direction:column; justify-content:center; }
-  .pin6 { background:#fff; color:#002A32; height:250px; display:flex; flex-direction:column; justify-content:center; box-shadow:6px 6px 0 #FAFF00; }
-  .pin6 .ptitle { color:#ED254E; }
-  a.btn { display:block; text-align:center; background:#ED254E; color:#fff; text-decoration:none; font-size:19px; padding:16px; border-radius:999px; margin-top:6px; font-family:'Pirata One', Arial, sans-serif; letter-spacing:1px; }
-  .foot { text-align:center; color:#FAFF00; font-size:13px; margin-top:24px; opacity:0.85; }
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;background:linear-gradient(160deg,#0b1026,#1a1033 45%,#3b0f2e);color:#fff;font-family:Arial,sans-serif;padding:24px 16px 40px;background-attachment:fixed}
+.wrap{max-width:900px;margin:0 auto}
+.hero{background:rgba(255,255,255,.08);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.25);border-radius:32px;padding:52px 28px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.45);margin-bottom:28px}
+.avatar{width:96px;height:96px;margin:0 auto 16px;background:linear-gradient(135deg,#ffcf5c,#ff5c8a);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px;font-family:'Pirata One',Arial}
+h1{font-family:'Pirata One',Arial;color:#fff;font-size:64px;line-height:1.05;margin-bottom:14px;text-shadow:0 4px 24px rgba(255,92,138,.6)}
+.tag{font-family:'Oswald',Arial;font-size:18px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#ffcf5c}
+.card{background:rgba(255,255,255,.07);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:26px;margin-bottom:20px;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.card h2{font-family:'Pirata One',Arial;color:#ffcf5c;font-size:38px;margin-bottom:14px}
+.card p,.card li{font-size:16px;line-height:1.7}
+.card ul{padding-left:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:linear-gradient(135deg,#ff5c8a,#7c4dff);color:#fff;padding:9px 17px;border-radius:999px;font-weight:bold;font-size:14px}
+.gallery{columns:3;column-gap:14px}
+@media(max-width:640px){.gallery{columns:2}h1{font-size:48px}}
+.pin{break-inside:avoid;border-radius:18px;margin-bottom:14px;overflow:hidden;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15)}
+.pin img{width:100%;display:block}
+.pin figcaption{padding:10px;text-align:center;font-family:'Oswald',Arial;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#ffcf5c}
+a.btn{display:block;text-align:center;background:linear-gradient(135deg,#ff5c8a,#7c4dff);color:#fff;text-decoration:none;font-size:20px;padding:16px;border-radius:999px;font-family:'Pirata One',Arial}
+.foot{text-align:center;color:#ffcf5c;font-size:13px;margin-top:24px;opacity:.85}
 </style>
 </head>
 <body>
@@ -277,6 +264,15 @@
         <figure class="pin"><img src="posters/silk-smitha/18.jpg" alt="Silk Smitha poster 18" loading="lazy"><figcaption>Silk Smitha 18</figcaption></figure>
         <figure class="pin"><img src="posters/silk-smitha/19.jpg" alt="Silk Smitha poster 19" loading="lazy"><figcaption>Silk Smitha 19</figcaption></figure>
         <figure class="pin"><img src="posters/silk-smitha/20.jpg" alt="Silk Smitha poster 20" loading="lazy"><figcaption>Silk Smitha 20</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/21.jpg" alt="Silk Smitha poster 21" loading="lazy"><figcaption>Silk Smitha 21</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/22.jpg" alt="Silk Smitha poster 22" loading="lazy"><figcaption>Silk Smitha 22</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/23.jpg" alt="Silk Smitha poster 23" loading="lazy"><figcaption>Silk Smitha 23</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/24.jpg" alt="Silk Smitha poster 24" loading="lazy"><figcaption>Silk Smitha 24</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/25.jpg" alt="Silk Smitha poster 25" loading="lazy"><figcaption>Silk Smitha 25</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/26.jpg" alt="Silk Smitha poster 26" loading="lazy"><figcaption>Silk Smitha 26</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/27.jpg" alt="Silk Smitha poster 27" loading="lazy"><figcaption>Silk Smitha 27</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/28.jpg" alt="Silk Smitha poster 28" loading="lazy"><figcaption>Silk Smitha 28</figcaption></figure>
+        <figure class="pin"><img src="posters/silk-smitha/29.jpg" alt="Silk Smitha poster 29" loading="lazy"><figcaption>Silk Smitha 29</figcaption></figure>
       </div>
     </div>
 
@@ -539,6 +535,38 @@
         <figure class="pin"><img src="posters/mumtaj/8.jpg" alt="Mumtaj poster 8" loading="lazy"><figcaption>Mumtaj 8</figcaption></figure>
         <figure class="pin"><img src="posters/mumtaj/9.jpg" alt="Mumtaj poster 9" loading="lazy"><figcaption>Mumtaj 9</figcaption></figure>
         <figure class="pin"><img src="posters/mumtaj/10.jpg" alt="Mumtaj poster 10" loading="lazy"><figcaption>Mumtaj 10</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Jyothi Lakshmi</h2>
+      <div class="gallery">
+        <figure class="pin"><img src="posters/jyothi-lakshmi/1.jpg" alt="Jyothi Lakshmi poster 1" loading="lazy"><figcaption>Jyothi Lakshmi 1</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/2.jpg" alt="Jyothi Lakshmi poster 2" loading="lazy"><figcaption>Jyothi Lakshmi 2</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/3.jpg" alt="Jyothi Lakshmi poster 3" loading="lazy"><figcaption>Jyothi Lakshmi 3</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/4.jpg" alt="Jyothi Lakshmi poster 4" loading="lazy"><figcaption>Jyothi Lakshmi 4</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/5.jpg" alt="Jyothi Lakshmi poster 5" loading="lazy"><figcaption>Jyothi Lakshmi 5</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/6.jpg" alt="Jyothi Lakshmi poster 6" loading="lazy"><figcaption>Jyothi Lakshmi 6</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/7.jpg" alt="Jyothi Lakshmi poster 7" loading="lazy"><figcaption>Jyothi Lakshmi 7</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/8.jpg" alt="Jyothi Lakshmi poster 8" loading="lazy"><figcaption>Jyothi Lakshmi 8</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/9.jpg" alt="Jyothi Lakshmi poster 9" loading="lazy"><figcaption>Jyothi Lakshmi 9</figcaption></figure>
+        <figure class="pin"><img src="posters/jyothi-lakshmi/10.jpg" alt="Jyothi Lakshmi poster 10" loading="lazy"><figcaption>Jyothi Lakshmi 10</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Pooja Hegde</h2>
+      <div class="gallery">
+        <figure class="pin"><img src="posters/pooja-hegde/1.jpg" alt="Pooja Hegde poster 1" loading="lazy"><figcaption>Pooja Hegde 1</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/2.jpg" alt="Pooja Hegde poster 2" loading="lazy"><figcaption>Pooja Hegde 2</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/3.jpg" alt="Pooja Hegde poster 3" loading="lazy"><figcaption>Pooja Hegde 3</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/4.jpg" alt="Pooja Hegde poster 4" loading="lazy"><figcaption>Pooja Hegde 4</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/5.jpg" alt="Pooja Hegde poster 5" loading="lazy"><figcaption>Pooja Hegde 5</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/6.jpg" alt="Pooja Hegde poster 6" loading="lazy"><figcaption>Pooja Hegde 6</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/7.jpg" alt="Pooja Hegde poster 7" loading="lazy"><figcaption>Pooja Hegde 7</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/8.jpg" alt="Pooja Hegde poster 8" loading="lazy"><figcaption>Pooja Hegde 8</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/9.jpg" alt="Pooja Hegde poster 9" loading="lazy"><figcaption>Pooja Hegde 9</figcaption></figure>
+        <figure class="pin"><img src="posters/pooja-hegde/10.jpg" alt="Pooja Hegde poster 10" loading="lazy"><figcaption>Pooja Hegde 10</figcaption></figure>
       </div>
     </div>
 
